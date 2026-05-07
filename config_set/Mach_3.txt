@@ -1,0 +1,15 @@
+# Параметры течения
+mach    = 3.0         # число Маха набегающего потока
+alpha   = 0.0       # угол атаки в градусах
+gamma   = 1.4       
+p_inf   = 1 
+rho_inf = 1.4      
+
+# Сетка 
+mesh_file = Meshes/cylinder.msh
+CFL   = 0.5       
+     
+# Вывод
+T_end = 60.0 
+io_step = 200    
+out_dir = /mnt/d/Study/cfd/output

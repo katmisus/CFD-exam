@@ -1,0 +1,29 @@
+============================================================
+  Cp(theta) domain sensitivity report
+============================================================
+
+  Comparison: large  vs  medium
+  File A : Geom_test/large.vtk  (32 pts)
+           cx=20.0000  cy=20.0000  R=1.0000
+  File B : Geom_test/medium.vtk  (32 pts)
+           cx=20.0000  cy=20.0000  R=1.0000
+
+  Max |Cp_A - Cp_B|  = 0.056353  at theta = 93.0 deg
+    Cp_A = -3.034185
+    Cp_B = -2.977832
+  Mean |Cp_A - Cp_B| = 0.024783
+  Verdict: OK  (< 0.09)
+------------------------------------------------------------
+
+  Comparison: medium  vs  small
+  File A : Geom_test/medium.vtk  (32 pts)
+           cx=20.0000  cy=20.0000  R=1.0000
+  File B : Geom_test/small.vtk  (32 pts)
+           cx=20.0000  cy=20.0000  R=1.0000
+
+  Max |Cp_A - Cp_B|  = 0.350422  at theta = 109.7 deg
+    Cp_A = -1.802067
+    Cp_B = -2.152490
+  Mean |Cp_A - Cp_B| = 0.138300
+  Verdict: FAIL (>= 0.15)
+------------------------------------------------------------
